@@ -27,7 +27,9 @@
   .foot{margin-top:auto;padding-top:1.2em;font-size:.75em;color:var(--muted)}
   .dark .foot{color:#AEB6CF}
   /* stat grid */
-  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1em;flex:1}
+  .stats{display:grid;grid-template-columns:repeat(6,1fr);gap:1.1em;flex:1}
+  .stat{grid-column:span 2}
+  .stat.big{grid-column:span 3}
   .stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.1em 1.3em;display:flex;flex-direction:column;justify-content:center}
   .stat .n{font-size:3em;font-weight:900;letter-spacing:-.02em;line-height:1}
   .stat .n small{font-size:.45em;font-weight:700;color:var(--emerald);margin-left:.3em}
@@ -53,8 +55,8 @@
   .row > .right{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1em}
   .note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9em 1.1em}
   .note b{display:block;font-size:1.6em;font-weight:900}
-  ul.m{list-style:none;display:grid;gap:.75em;font-size:1.02em}
-  ul.m li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75em 1.1em;line-height:1.4}
+  ul.m{list-style:none;display:grid;gap:.5em;font-size:.88em}
+  ul.m li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.55em 1em;line-height:1.35}
   ul.m li b{font-weight:700}
   .nav{position:fixed;right:18px;bottom:14px;color:#AEB6CF;font:600 13px Inter,sans-serif;user-select:none}
   .nav button{background:#ffffff1a;border:0;color:#fff;border-radius:8px;padding:6px 12px;margin-left:6px;cursor:pointer;font:inherit}
@@ -77,9 +79,10 @@
     <div class="kicker">Tóm tắt</div>
     <h2>Từ trang 2 Google lên <span class="mark">nguồn sign-up</span> mỗi tháng</h2>
     <div class="stats">
-      <div class="stat"><div class="n">723</div><div class="l">Sign-up từ SEO + AI search</div><div class="d">Organic 495 · AI 228 · không tốn tiền ads</div></div>
+      <div class="stat big"><div class="n">723</div><div class="l">Sign-up từ SEO + AI search</div><div class="d">Organic 495 · AI 228 · không tốn tiền ads</div></div>
+      <div class="stat big"><div class="n">22</div><div class="l">Paid user từ SEO + AI search</div><div class="d">Organic 17 · AI 5 · từ 3/tháng (T7) lên 5-7/tháng (T10-11)</div></div>
       <div class="stat"><div class="n">3.784<small>×10</small></div><div class="l">Click từ Google / tháng (T11)</div><div class="d">Tháng onboard: ~360</div></div>
-      <div class="stat"><div class="n">~194K<small>×17</small></div><div class="l">Lượt hiển thị Google / tháng (T11)</div><div class="d">Tháng onboard: ~11.600</div></div>
+      <div class="stat"><div class="n">~194K<small>×17</small></div><div class="l">Lượt hiện Google / tháng (T11)</div><div class="d">Tháng onboard: ~11.600</div></div>
       <div class="stat"><div class="n">14.5 → 7.5</div><div class="l">Vị trí trung bình</div><div class="d">Từ trang 2 lên trang 1</div></div>
     </div>
   </section>
@@ -128,6 +131,7 @@
     <ul class="m">
       <li><b>Mốc thời gian:</b> 07/05/2026 (ngày onboard) đến 13/12/2026.</li>
       <li><b>Sign-up:</b> GA4, sự kiện complete_sign_up_google + complete_sign_up_email, chỉ kênh Organic Search và AI Assistant.</li>
+      <li><b>Paid user:</b> GA4, sự kiện complete_plan_upgrade_on_billing_detail, user có kênh đầu tiên là Organic Search hoặc AI Assistant, 07/05–16/12.</li>
       <li><b>Loại 126 sign-up tháng 10:</b> bị GA4 ghi nhầm vào Organic (landing /sign-in, 19–28/10).</li>
       <li><b>Traffic SEO:</b> lấy từ Google Search Console vì GA4 trên promer.ai chưa ghi nhận đủ trước tháng 6.</li>
       <li><b>Sessions AI:</b> GA4, đã loại traffic từ Việt Nam (người trong công ty).</li>
